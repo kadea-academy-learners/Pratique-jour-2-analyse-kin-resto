@@ -11,10 +11,12 @@
 
 Au moins 7 entités. Une entité est un nom au singulier dont on peut compter plusieurs exemplaires.
 
-| Entité | Ce qu'elle représente |
-|---|---|
-| Client | une personne inscrite qui commande des plats |
-| … | … |
+Pour chaque entité, expliquez avec vos mots pourquoi c'est une entité et pas un simple attribut. Le coach vous le demandera à l'oral.
+
+| Entité | Ce qu'elle représente | Pourquoi ce choix |
+|---|---|---|
+| Client | une personne inscrite qui commande des plats | on en compte plusieurs, et chacun a ses propres informations (nom, e-mail, téléphones) |
+| … | … | … |
 
 ### 2. Les attributs et l'identifiant de chaque entité
 
@@ -24,11 +26,13 @@ L'identifiant deviendra la clé primaire : il doit être unique et ne jamais cha
 
 - **Identifiant :** …
 - **Attributs :** …
+- **Pourquoi ce choix d'identifiant :** …
 
 #### …
 
 - **Identifiant :** …
 - **Attributs :** …
+- **Pourquoi ce choix d'identifiant :** …
 
 ### 3. Le dictionnaire de données
 
@@ -48,10 +52,10 @@ Types possibles : `texte`, `entier`, `décimal`, `date`, `heure`, `booléen`. Co
 
 Chaque relation s'écrit dans les deux sens avec un verbe. Type : un-à-un, un-à-plusieurs ou plusieurs-à-plusieurs.
 
-| Entité A | Verbe A → B | Entité B | Verbe B → A | Type |
-|---|---|---|---|---|
-| Client | passe plusieurs | Commande | est passée par un seul | un-à-plusieurs |
-| … | … | … | … | … |
+| Entité A | Verbe A → B | Entité B | Verbe B → A | Type | Pourquoi ce choix |
+|---|---|---|---|---|---|
+| Client | passe plusieurs | Commande | est passée par un seul | un-à-plusieurs | le cahier des charges dit qu'une commande est passée par *un* client, et un client commande souvent |
+| … | … | … | … | … | … |
 
 ### 5. Le schéma
 
@@ -89,6 +93,14 @@ Rectangles pour les entités, traits avec le verbe pour les relations (à la mai
 
 - Réponse : …
 - Justification : …
+
+---
+
+## Mes questions
+
+Ce que je n'ai pas compris, ou ce que j'ai fait sans être sûr (à poser au coach) :
+
+- …
 
 ---
 
